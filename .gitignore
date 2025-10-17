@@ -9,6 +9,7 @@ dist/
 rsbuild-dist/
 rspack-dist/
 webpack-dist/
+packages/**/target
 
 # Profile
 .rspack-profile-*/

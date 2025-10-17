@@ -1,0 +1,15 @@
+{
+    "name": "plugin-swc-env-name-demo",
+    "version": "0.1.0",
+    "description": "",
+    "author": "",
+    "license": "ISC",
+    "keywords": ["swc-plugin"],
+    "main": "target/wasm32-wasip1/release/plugin_swc_env_name_demo.wasm",
+    "scripts": {
+        "preinstall": "pnpm build",
+        "build": "cargo build-wasip1 --release"
+    },
+    "files": [],
+    "preferUnplugged": true
+}
